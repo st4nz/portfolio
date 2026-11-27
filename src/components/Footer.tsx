@@ -5,7 +5,7 @@ const Footer = () => {
                 <p>
                     Designed &amp; Developed by{" "}
                     <a
-                        href="https://github.com/jstani7"
+                        href="https://github.com/st4nz"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-md-on-background font-medium hover:underline decoration-neutral-400 underline-offset-4 transition-colors"
